@@ -1,9 +1,13 @@
 <?php
 /*
-Plugin Name: Lightweight Grid Columns
-Plugin URI: https://generatepress.com
+Plugin Name: Lightweight Grid Columns (Afterware maintained)
+Plugin URI: https://afterware.io/plugins/lightweight-grid-columns
 Description: Add columns to your content using easy to use shortcodes.
-Version: 1.0
+Version: 1.0.0.1
+Afterware Changes: Modified by Afterware on 2026-11-17.
+Update URI: https://updates.afterware.io/lightweight-grid-columns
+Requires at least: 6.8.3
+Requires PHP: 8.3.28
 Author: Tom Usborne
 Author URI: https://tomusborne.com
 License: GNU General Public License v2 or later

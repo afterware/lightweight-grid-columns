@@ -1,10 +1,11 @@
 === Lightweight Grid Columns ===
+Requires PHP: 8.3.28
 Contributors: edge22
 Donate link: https://generatepress.com/ongoing-development
 Tags: columns, columns shortcode, grid columns
-Requires at least: 4.5
-Tested up to: 5.1
-Stable tag: 1.0
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.0.0.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -12,7 +13,9 @@ Easily add desktop, tablet and mobile friendly columns to your content using an 
 
 == Description ==
 
-Lightweight Grid Columns are super easy to use! Install and activate the plugin, then look for the columns icon within your TinyMCE toolbar (see screenshots).
+Afterware updated this readme on 2026-11-17. This is an independent Afterware-maintained fork. It is not endorsed by or affiliated with the original author.
+
+Lightweight Grid Columns are super easy to use! Install and activate the plugin, then look for the columns icon within your TinyMCE toolbar.
 
 Specify your desired desktop, tablet and mobile widths of the columns, add your content and then insert your shortcode into your content.
 
@@ -44,7 +47,7 @@ In most cases, #1 will work fine and is way easier.
 
 * Make sure Lightweight Grid Columns is activated.
 * While editing your post or page, go into the "Visual Editor".
-* Look for the columns icon (see screenshots tab).
+* Look for the columns icon.
 * Choose your desktop, tablet and mobile grid widths.
 * If you're adding the last column in a row, check the "Last" checkbox (this is important).
 
@@ -89,12 +92,6 @@ You can use:
 By default, JS equal heights are set to "true".
 
     [lgc_column grid="25" tablet_grid="50" mobile_grid="100" equal_heights="true"]Some content[/lgc_column]
-
-== Screenshots ==
-
-1. The columns icon in your TinyMCE editor.
-2. The options inside the columns shortcode generator.
-3. A look at some awesome columns!
 
 == Changelog ==
 
